@@ -1,10 +1,10 @@
 #
 # Title: Che's DNS over HTTPS Block List
 # Description: The Blocklist to filter DNS over HTTPS domains. Data source for the list is https://github.com/curl/curl/wiki/DNS-over-HTTPS.
-# Version: 2026-11-14
+# Version: 2026-12-05
 # Homepage: https://github.com/krsmanovic/dns-doh-blocklist
 # Raw URL: https://raw.githubusercontent.com/krsmanovic/dns-doh-blocklist/refs/heads/main/doh_blocklist.txt
-# Last modified: 2026-11-14T06:42:18.874941+00Z
+# Last modified: 2026-12-05T08:00:54.723572+00Z
 #
 
 # AdFilter
@@ -17,6 +17,8 @@ adfreedns.top
 # AdGuard
 dns.adguard-dns.com
 family.adguard-dns.com
+
+# AdGuard Uncensored
 unfiltered.adguard-dns.com
 
 # AliDNS
@@ -36,6 +38,9 @@ dns.applewebkit.dev
 
 # Aquilenet DNS
 dns.aquilenet.fr
+
+# alekberg
+dnsnl.alekberg.net
 
 # arnor.org
 nsec.arnor.org
@@ -58,11 +63,11 @@ dns.belnet.be
 # Ben Hocking
 dns.bmwhocking.com
 
+# bezmezhau
+dns.bezmezhau.com
+
 # BITServices
 dns.bitservices.io
-
-# Blokada DNS
-dns.blokada.org
 
 # Blue Shield Umbrella
 rfree1.blue-shield.at
@@ -92,9 +97,13 @@ dns.christerwaren.fi
 # ChunghwaMC
 dns.chunghwamc.com
 
-# CIRA Canadian Shield
+# CIRA Canadian Shield Private
 private.canadianshield.cira.ca
+
+# CIRA Canadian Shield Protected
 protected.canadianshield.cira.ca
+
+# CIRA Canadian Shield Family
 family.canadianshield.cira.ca
 
 # Cisco Umbrella (OpenDNS)
@@ -115,8 +124,20 @@ security.cloudflare-dns.com
 family.cloudflare-dns.com
 dns64.cloudflare-dns.com
 
+# Control D Unfiltered
+freedns.controld.com
+
 # Control D
 freedns.controld.com
+
+# conversoempire
+dns.conversoempire.tech
+
+# cooldns
+dns.cooldns.one
+
+# cooldns USA
+us.dns.cooldns.one
 
 # CynthiaLabs
 dns.cynthialabs.net
@@ -153,6 +174,8 @@ protective.joindns4.eu
 child.joindns4.eu
 noads.joindns4.eu
 child-noads.joindns4.eu
+
+# DNS4EU Unfiltered
 unfiltered.joindns4.eu
 
 # dns4me
@@ -193,11 +216,26 @@ dns.pub
 # doh.beauty
 doh.beauty
 
+# doh.best
+doh.best
+
 # doh.buzz
 doh.buzz
 
+# doh.haus
+doh.haus
+
+# doh.lv
+doh.lv
+
 # domreg.lt
 doh.domreg.lt
+
+# dremaxx
+open.dns.dremaxx.com
+
+# dremaxx No-Adult
+family.dns.dremaxx.com
 
 # dshubham.xyz
 agh.dshubham.xyz
@@ -228,6 +266,9 @@ dns.faked.org
 
 # familiamv.net
 dnsvps.familiamv.net
+
+# fancyorg.at
+dns.fancyorg.at
 
 # farshidhakimy.de
 dns.farshidhakimy.de
@@ -261,6 +302,7 @@ dns.gamban.com
 dns.google
 dns64.dns.google
 8888.google
+8.8.8.8
 
 # Guardio
 dns.guard.io
@@ -277,10 +319,10 @@ ctif.hagezi.org
 # Hakase
 dns.haka.se
 
-# HNS DoH
-hnsdoh.com
+# HostuxDNS
+dns.hostux.net
 
-# Hostux.net
+# HostuxDNS Standard
 dns.hostux.net
 
 # Huque
@@ -326,6 +368,9 @@ dns.liberador.net
 # LibreDNS
 doh.libredns.gr
 
+# LibreDNS Non-filtering
+doh.libredns.gr
+
 # loadlow.me
 loadlow.me
 
@@ -353,20 +398,16 @@ dns.mayx.eu.org
 # meddy94.de
 adguard.meddy94.de
 
-# mh4ckt3mh4ckt1c4s.xyz
-dns.mh4ckt3mh4ckt1c4s.xyz
-
-# m-it.ro
-addns1.m-it.ro
-
 # mmmalia.com
 doh.mmmalia.com
 
 # mydns.network
-freedom.mydns.network
 paranoia.mydns.network
 adblock.mydns.network
 family.mydns.network
+
+# mydns.network Uncensored
+freedom.mydns.network
 
 # MZJ Technology
 dns.mzjtechnology.com
@@ -380,9 +421,6 @@ gb-lon-w-p-2.nashkan.net
 ro-buc-w-p-1.nashkan.net
 sg-w-p-1.nashkan.net
 us-chi-w-p-1.nashkan.net
-us-jac-w-f-1.nashkan.net
-us-jac-w-p-1.nashkan.net
-us-kan-w-p-1.nashkan.net
 us-nyc-w-p-1.nashkan.net
 
 # neeb.it
@@ -405,6 +443,9 @@ dns.njal.la
 
 # novg.net
 dns.novg.net
+
+# null31
+ibuki.cgnat.net
 
 # Omada
 dns.omada.cafe
@@ -434,12 +475,17 @@ privacy.plumedns.com
 # Practically Unhackable
 dns.practicallyunhackable.com
 
+# publicarray dns.seby.io
+doh.seby.io
+
 # Quad9
 dns.quad9.net
 dns9.quad9.net
-dns10.quad9.net
 dns11.quad9.net
 dns12.quad9.net
+
+# Quad9 No Filter
+dns10.quad9.net
 
 # Quiet Rocks
 dns.quiet.rocks
@@ -484,9 +530,6 @@ dns.simplylinux.ch
 # skrep.eu
 dns.skrep.eu
 
-# Sktr
-dns.sktr.com.tr
-
 # Slinkyman.net
 dns.slinkyman.net
 
@@ -520,8 +563,14 @@ dns.tls-data.de
 # Tiarap
 doh.tiar.app
 
+# TheGreatAzizi All
+dns.theazizi.ir
+
 # UncensoredDNS
 anycast.uncensoreddns.org
+
+# Unruly Citizen
+xyz01-srv.unrulycitizen.com
 
 # unx.io
 dns.unx.io
@@ -532,11 +581,11 @@ adfree.usableprivacy.net
 # v.recipes
 v.recipes
 
+# v.recipes Unfiltered
+v.recipes
+
 # vaioswolke.xyz
 dns.vaioswolke.xyz
-
-# v0dka.ru
-v0dka.ru
 
 # waringer-atg.de
 abel.waringer-atg.de
@@ -548,17 +597,13 @@ wikimedia-dns.org
 dns.w3ctag.org
 
 # YunZheng LAB DNS
-dns.yunzheng.space
 filter.dns.yunzheng.space
+
+# YunZheng LAB DNS Unfiltered
+dns.yunzheng.space
 
 # zdn.ro
 zdn.ro
 
 # 4NetGuides
 ns2.4netguides.org
-
-# @null31
-ibuki.cgnat.net
-
-# @publicarray dns.seby.io
-doh.seby.io
