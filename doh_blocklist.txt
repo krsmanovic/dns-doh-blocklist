@@ -1,33 +1,42 @@
 #
 # Title: Che's DNS over HTTPS Block List
 # Description: The Blocklist to filter DNS over HTTPS domains. Data source for the list is https://github.com/curl/curl/wiki/DNS-over-HTTPS.
-# Version: 2026-12-05
+# Version: 2026-12-12
 # Homepage: https://github.com/krsmanovic/dns-doh-blocklist
 # Raw URL: https://raw.githubusercontent.com/krsmanovic/dns-doh-blocklist/refs/heads/main/doh_blocklist.txt
-# Last modified: 2026-12-05T08:00:54.723572+00Z
+# Last modified: 2026-12-12T14:54:54.033139+00Z
 #
 
-# AdFilter
+# 4netguides
+ns2.4netguides.org
+
+# a47.me
+dns.a47.me
+
+# adfilter
 per.adfilter.net
 adl.adfilter.net
 
-# Adfreedns
+# adfreedns
 adfreedns.top
 
-# AdGuard
+# adguard uncensored
+unfiltered.adguard-dns.com
+
+# adguard
 dns.adguard-dns.com
 family.adguard-dns.com
 
-# AdGuard Uncensored
-unfiltered.adguard-dns.com
+# alekberg
+dnsnl.alekberg.net
 
-# AliDNS
+# alidns
 dns.alidns.com
 
-# Andrews & Arnold
+# andrews & arnold
 dns.aa.net.uk
 
-# Angry.im
+# angry.im
 doh.angry.im
 
 # anon.no
@@ -36,40 +45,34 @@ dns.anon.no
 # applewebkit.dev
 dns.applewebkit.dev
 
-# Aquilenet DNS
+# aquilenet dns
 dns.aquilenet.fr
-
-# alekberg
-dnsnl.alekberg.net
 
 # arnor.org
 nsec.arnor.org
 
-# Asteri Moon
+# asteri moon
 dns.asterimoon.com
-
-# a47.me
-dns.a47.me
 
 # bazooki-infra.dev
 bazooki-infra.dev
 
-# BeatQuantum
+# beatquantum
 beatquantum.com
 
-# Belnet
+# belnet
 dns.belnet.be
 
-# Ben Hocking
+# ben hocking
 dns.bmwhocking.com
 
 # bezmezhau
 dns.bezmezhau.com
 
-# BITServices
+# bitservices
 dns.bitservices.io
 
-# Blue Shield Umbrella
+# blue shield umbrella
 rfree1.blue-shield.at
 rfree2.blue-shield.at
 
@@ -79,71 +82,74 @@ dns.brembeck.cloud
 # busold.ws
 dns.busold.ws
 
-# Canarypwn
+# canarypwn
 doh.aaaab3n.moe
 
 # caspervk.net
 dns.caspervk.net
 
-# CERT Estonia
+# cert estonia
 dns.cert.ee
 
 # chenu.ch
 dns.chenu.ch
 
-# Christer Warén
+# christer warén
 dns.christerwaren.fi
 
-# ChunghwaMC
+# chunghwamc
 dns.chunghwamc.com
 
-# CIRA Canadian Shield Private
-private.canadianshield.cira.ca
-
-# CIRA Canadian Shield Protected
-protected.canadianshield.cira.ca
-
-# CIRA Canadian Shield Family
+# cira canadian shield family
 family.canadianshield.cira.ca
 
-# Cisco Umbrella (OpenDNS)
+# cira canadian shield private
+private.canadianshield.cira.ca
+
+# cira canadian shield protected
+protected.canadianshield.cira.ca
+
+# cisco umbrella (opendns)
 doh.opendns.com
 doh.familyshield.opendns.com
 doh.umbrella.com
 
-# CleanBrowsing
+# cleanbrowsing
 doh.cleanbrowsing.org
 
-# CleverAdmin
+# cleveradmin
 dns1.techniverse.net
 
-# Cloudflare
+# cloudflare
 cloudflare-dns.com
 mozilla.cloudflare-dns.com
 security.cloudflare-dns.com
 family.cloudflare-dns.com
 dns64.cloudflare-dns.com
 
-# Control D Unfiltered
+# control d unfiltered
 freedns.controld.com
 
-# Control D
+# control d
 freedns.controld.com
 
 # conversoempire
 dns.conversoempire.tech
 
+# cooldns usa
+us.dns.cooldns.one
+
 # cooldns
 dns.cooldns.one
 
-# cooldns USA
-us.dns.cooldns.one
-
-# CynthiaLabs
+# cynthialabs
 dns.cynthialabs.net
 
-# CZ.NIC
+# cz.nic
 odvr.nic.cz
+
+# d94.xyz
+dns.d94.xyz
 
 # datenquark.de
 dns.datenquark.de
@@ -151,32 +157,34 @@ dns.datenquark.de
 # dev-umbrellagov
 dns.dev-umbrellagov.com
 
-# Digitale Gesellschaft
+# digitale gesellschaft
 dns.digitale-gesellschaft.ch
 
-# Disconnect.app
+# disconnect.app
 doh.disconnect.app
+
+# dns over tor
+japan.dnsovertor.cc
+chuncheon.dnsovertor.cc
+seoul.dnsovertor.cc
 
 # dns.digitalsize.net
 dns.digitalsize.net
 
-# DNSGuard
-dns.dnsguard.pub
-
-# DNS.SB
+# dns.sb
 doh.dns.sb
 
-# DNS4all
+# dns4all
 doh.dns4all.eu
 
-# DNS4EU
+# dns4eu unfiltered
+unfiltered.joindns4.eu
+
+# dns4eu
 protective.joindns4.eu
 child.joindns4.eu
 noads.joindns4.eu
 child-noads.joindns4.eu
-
-# DNS4EU Unfiltered
-unfiltered.joindns4.eu
 
 # dns4me
 ca01.dns4me.net
@@ -191,26 +199,24 @@ nz01.dns4me.net
 ie01.dns4me.net
 de01.dns4me.net
 
+# dnsdoh
+dnsdoh.art
+
 # dnsforge.de
 dnsforge.de
 clean.dnsforge.de
 hard.dnsforge.de
 
-# dnsHome.de
+# dnsguard
+dns.dnsguard.pub
+
+# dnshome.de
 dns.dnshome.de
 
 # dnslow.me
 dnslow.me
 
-# DNS over Tor
-japan.dnsovertor.cc
-chuncheon.dnsovertor.cc
-seoul.dnsovertor.cc
-
-# DNSDOH
-dnsdoh.art
-
-# DNSPod
+# dnspod
 dns.pub
 
 # doh.beauty
@@ -231,31 +237,28 @@ doh.lv
 # domreg.lt
 doh.domreg.lt
 
+# dremaxx no-adult
+family.dns.dremaxx.com
+
 # dremaxx
 open.dns.dremaxx.com
-
-# dremaxx No-Adult
-family.dns.dremaxx.com
 
 # dshubham.xyz
 agh.dshubham.xyz
 
-# Dukun.de
+# dukun.de
 dukun.de
 
 # duröhre.de
 xn--durhre-yxa.de
 
-# d94.xyz
-dns.d94.xyz
-
-# Easy HNS
+# easy hns
 dns.easyhns.com
 
-# Ekinao
+# ekinao
 dns.ekinao.com
 
-# Elemental Software
+# elemental software
 dns.elemental.software
 
 # envs.net
@@ -273,11 +276,11 @@ dns.fancyorg.at
 # farshidhakimy.de
 dns.farshidhakimy.de
 
-# FDN - French Data Network
+# fdn - french data network
 ns0.fdn.fr
 ns1.fdn.fr
 
-# Feroz
+# feroz
 doh.li
 
 # ffmuc.net
@@ -286,113 +289,113 @@ doh.ffmuc.net
 # floriantinney.de
 dns.floriantinney.de
 
-# Foundation for Applied Privacy
+# foundation for applied privacy
 doh.applied-privacy.net
 
-# FurrIX vIX
+# furrix vix
 dns.furrix.zone
 
-# FutaDNS
+# futadns
 doh.futa.gg
 
-# Gamban
+# gamban
 dns.gamban.com
 
-# Google
+# google
 dns.google
 dns64.dns.google
 8888.google
 8.8.8.8
 
-# Guardio
+# guardio
 dns.guard.io
 
-# Hafnova
+# hafnova
 secure.hafnova.com
 
-# HaGeZi DNS
+# hagezi dns
 root.hagezi.org
 wurzn.hagezi.org
 juuri.hagezi.org
 ctif.hagezi.org
 
-# Hakase
+# hakase
 dns.haka.se
 
-# HostuxDNS
+# hostuxdns standard
 dns.hostux.net
 
-# HostuxDNS Standard
+# hostuxdns
 dns.hostux.net
 
-# Huque
+# huque
 doth.huque.com
 
-# In-Berlin
+# in-berlin
 dns1.in-berlin.de
 dns2.in-berlin.de
 
-# Inforlogia
+# inforlogia
 dns.inforlogia.com
 
-# Internet Initiative Japan
+# internet initiative japan
 public.dns.iij.jp
 
 # kapite.in
 dns.kapite.in
 
-# Kernel Error
+# kernel error
 dns.kernel-error.de
 
 # kescher
 dns.kescher.at
 
-# Koala
+# koala
 dns.koala.us.to
 
-# Kosan
+# kosan
 dns.kosan.moe
 
 # krctech.dev
 adblock.krctech.dev
 
-# La Contre-Voie
+# l337.site
+dns.l337.site
+
+# la contre-voie
 doh.lacontrevoie.fr
 
 # le_dns
 ledns.eu
 
-# Liberador.net
+# liberador.net
 dns.liberador.net
 
-# LibreDNS
+# libredns non-filtering
 doh.libredns.gr
 
-# LibreDNS Non-filtering
+# libredns
 doh.libredns.gr
 
 # loadlow.me
 loadlow.me
 
-# LobbyGod
+# lobbygod
 dns.lobbygod.com
 
-# LuMa Medien
+# luma medien
 dns.luma-medien.com
-
-# l337.site
-dns.l337.site
 
 # marasov.id
 dns.marasov.id
 
-# Masters of Cloud
+# masters of cloud
 masters-of-cloud.de
 
 # mateo.ovh
 dns.mateo.ovh
 
-# Mayx
+# mayx
 dns.mayx.eu.org
 
 # meddy94.de
@@ -401,44 +404,39 @@ adguard.meddy94.de
 # mmmalia.com
 doh.mmmalia.com
 
+# mydns.network uncensored
+freedom.mydns.network
+
 # mydns.network
 paranoia.mydns.network
 adblock.mydns.network
 family.mydns.network
 
-# mydns.network Uncensored
-freedom.mydns.network
-
-# MZJ Technology
+# mzj technology
 dns.mzjtechnology.com
 
 # nashkan.net
 ae-fuj-w-p-1.nashkan.net
 ae-fuj-w-p-2.nashkan.net
 ae-fuj-w-p-3.nashkan.net
-au-syd-w-f-1.nashkan.net
 gb-lon-w-p-2.nashkan.net
 ro-buc-w-p-1.nashkan.net
 sg-w-p-1.nashkan.net
-us-chi-w-p-1.nashkan.net
 us-nyc-w-p-1.nashkan.net
 
 # neeb.it
 dns.neeb.it
 
-# NextDNS
+# nextdns
 dns.nextdns.io
 
-# Nick Slowinski
+# nick slowinski
 dns.nick-slowinski.de
 
-# Nicolas Dorriere
+# nicolas dorriere
 doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr
 
-# NiYaWe
-doh.niyawe.de
-
-# Njalla
+# njalla
 dns.njal.la
 
 # novg.net
@@ -447,50 +445,50 @@ dns.novg.net
 # null31
 ibuki.cgnat.net
 
-# Omada
+# omada
 dns.omada.cafe
 
-# OpenBLD.net
+# openbld.net
 ada.openbld.net
 
-# OpenLoop
+# openloop
 ag.apollohct.com
 
-# PaesaDNS
+# paesadns
 dns.paesa.es
 
-# Paulo
+# paulo
 dns.paulo.nom.za
 
-# Pavol Decky
+# pavol decky
 dns.decky.eu
 
 # plan9-dns
 kronos.plan9-dns.com
 helios.plan9-dns.com
 
-# PlumeDNS
+# plumedns
 privacy.plumedns.com
 
-# Practically Unhackable
+# practically unhackable
 dns.practicallyunhackable.com
 
 # publicarray dns.seby.io
 doh.seby.io
 
-# Quad9
+# quad9 no filter
+dns10.quad9.net
+
+# quad9
 dns.quad9.net
 dns9.quad9.net
 dns11.quad9.net
 dns12.quad9.net
 
-# Quad9 No Filter
-dns10.quad9.net
-
-# Quiet Rocks
+# quiet rocks
 dns.quiet.rocks
 
-# QWER DNS
+# qwer dns
 dog.dns.qwer.pw
 tiger.dns.qwer.pw
 
@@ -500,22 +498,22 @@ dns.redhosting.com.ar
 # regiopolis.cloud
 regiopolis.cloud
 
-# Restena
+# restena
 dnspub.restena.lu
 
-# RetakeCS
+# retakecs
 dns.retakecs.com
 
-# RethinkDNS
+# rethinkdns
 sky.rethinkdns.com
 
-# RobinGroppe.de
+# robingroppe.de
 dns.rbn.gr
 
 # roedel.cloud
 dns.roedel.cloud
 
-# SafeServe
+# safeserve
 safeservedns.com
 
 # shoupperuser.com
@@ -530,80 +528,77 @@ dns.simplylinux.ch
 # skrep.eu
 dns.skrep.eu
 
-# Slinkyman.net
+# slinkyman.net
 dns.slinkyman.net
 
-# SmartGuard
+# smartguard
 dns.smartguard.io
 
-# Startup Stack
+# startup stack
 dns.startupstack.tech
-
-# SZ DNS
-doh.sz-dns.com
 
 # stirringphoto.com
 dns.stirringphoto.com
 
-# Sunet DNS
+# sunet dns
 resolver.sunet.se
 
-# Switch
+# switch
 dns.switch.ch
 
-# Telekom Deutschland
+# sz dns
+doh.sz-dns.com
+
+# telekom deutschland
 dns.telekom.de
 
-# TipsyCoffee
-dns.tipsy.coffee
-
-# Tls-data.de
-dns.tls-data.de
-
-# Tiarap
-doh.tiar.app
-
-# TheGreatAzizi All
+# thegreatazizi all
 dns.theazizi.ir
 
-# UncensoredDNS
+# tiarap
+doh.tiar.app
+
+# tipsycoffee
+dns.tipsy.coffee
+
+# tls-data.de
+dns.tls-data.de
+
+# uncensoreddns
 anycast.uncensoreddns.org
 
-# Unruly Citizen
+# unruly citizen
 xyz01-srv.unrulycitizen.com
 
 # unx.io
 dns.unx.io
 
-# Usable Privacy
+# usable privacy
 adfree.usableprivacy.net
 
-# v.recipes
+# v.recipes unfiltered
 v.recipes
 
-# v.recipes Unfiltered
+# v.recipes
 v.recipes
 
 # vaioswolke.xyz
 dns.vaioswolke.xyz
 
+# w3c tag
+dns.w3ctag.org
+
 # waringer-atg.de
 abel.waringer-atg.de
 
-# Wikimedia DNS
+# wikimedia dns
 wikimedia-dns.org
 
-# W3C TAG
-dns.w3ctag.org
-
-# YunZheng LAB DNS
-filter.dns.yunzheng.space
-
-# YunZheng LAB DNS Unfiltered
+# yunzheng lab dns unfiltered
 dns.yunzheng.space
+
+# yunzheng lab dns
+filter.dns.yunzheng.space
 
 # zdn.ro
 zdn.ro
-
-# 4NetGuides
-ns2.4netguides.org
