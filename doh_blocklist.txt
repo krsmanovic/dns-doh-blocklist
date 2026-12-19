@@ -1,46 +1,330 @@
 #
 # Title: Che's DNS over HTTPS Block List
 # Description: The Blocklist to filter DNS over HTTPS domains. Data source for the list is https://github.com/curl/curl/wiki/DNS-over-HTTPS.
-# Version: 2026-12-12
+# Version: 2026-12-19
 # Homepage: https://github.com/krsmanovic/dns-doh-blocklist
 # Raw URL: https://raw.githubusercontent.com/krsmanovic/dns-doh-blocklist/refs/heads/main/doh_blocklist.txt
-# Last modified: 2026-12-12T14:54:54.033139+00Z
+# Last modified: 2026-12-19T05:27:57.461460+00Z
 #
+
+# 00dani.me
+ns.00dani.me
+
+# 041312.xyz
+adg.041312.xyz
+
+# 075555.xyz
+cc.075555.xyz
+
+# 0ooo.icu
+dns.0ooo.icu
+
+# 0rz.space
+1.0rz.space
+2.0rz.space
+
+# 11i.eu
+1.11i.eu
+2.11i.eu
+3.11i.eu
+
+# 123000123.xyz
+123000123.xyz
+
+# 143.sh
+test.143.sh
+
+# 19151120.xyz
+adguard.19151120.xyz
+
+# 23-4.cn
+dns.23-4.cn
+
+# 24ping.ru
+dns.24ping.ru
+
+# 320888.xyz
+dns.320888.xyz
+
+# 330k.biz
+oracle001.330k.biz
+
+# 331376.xyz
+dns.331376.xyz
+
+# 3456.kr
+dhlifeus-micro1.dns.3456.kr
+
+# 360.cn
+doh.360.cn
+
+# 3dcapitaltrust.net
+dns.3dcapitaltrust.net
+
+# 3jjxxl.tech
+3jjxxl.tech
+
+# 3k.work
+adg.3k.work
+
+# 3wv.de
+dns.3wv.de
+
+# 42l.fr
+doh.42l.fr
 
 # 4netguides
 ns2.4netguides.org
 
+# 51st.top
+adh.51st.top
+
+# 5201344.xyz
+n.5201344.xyz
+
+# 546413.xyz
+adguard2.546413.xyz
+
+# 652476.xyz
+652476.xyz
+
+# 70x4.ru
+ams.70x4.ru
+dns.70x4.ru
+
+# 78e281a9.ru
+78e281a9.ru
+
+# 7sec.com.br
+dns.7sec.com.br
+
+# 7vpn.com
+dns.7vpn.com
+
+# 800801.xyz
+ad.800801.xyz
+
+# 853852.xyz
+dns.853852.xyz
+
+# 883933770.xyz
+tyo.883933770.xyz
+
+# 888654.xyz
+dns.888654.xyz
+
+# 8ws.net
+arches-srv1.8ws.net
+arches-srv2.8ws.net
+
+# 920313.xyz
+dns.920313.xyz
+
+# 95576.app
+jp.95576.app
+
+# 9827015.xyz
+9827015.xyz
+
+# 985900.xyz
+dns.985900.xyz
+
+# a1i3nx.dev
+a1i3nx.dev
+
 # a47.me
 dns.a47.me
+
+# aab.im
+us.aab.im
+
+# aaronplayzgaming.com
+dns.aaronplayzgaming.com
+
+# abcvoltarioltd.com
+aguard.abcvoltarioltd.com
+
+# abd.ong
+adguard.abd.ong
+
+# abdullahabas.de
+dns.abdullahabas.de
+
+# abdullahabas.online
+dns.abdullahabas.online
+
+# abppro.ru
+dns.abppro.ru
+
+# abpvn.org
+abpvn.org
+
+# absolight.net
+resolver1.absolight.net
+
+# abstergo.it
+block.abstergo.it
+
+# achmadbagoes.my.id
+doh.achmadbagoes.my.id
+
+# acrobyte.org
+adguard.acrobyte.org
 
 # adfilter
 per.adfilter.net
 adl.adfilter.net
 
+# adfiltro.fun
+adfiltro.fun
+
+# adfreedns.eu
+adfreedns.eu
+
+# adfreedns.org
+dns.adfreedns.org
+
 # adfreedns
 adfreedns.top
 
-# adguard uncensored
-unfiltered.adguard-dns.com
+# adghs.de
+adghs.de
+
+# adguard-home.de
+adguard-home.de
 
 # adguard
 dns.adguard-dns.com
 family.adguard-dns.com
 
+# adguard uncensored
+unfiltered.adguard-dns.com
+
+# adguardaaron.com
+adguardaaron.com
+
+# adnull.com
+dns.adnull.com
+
+# advaitghaisas.in
+y3suyx0cg2lewi2dmn.advaitghaisas.in
+
+# aebas.com
+dns.aebas.com
+
+# afixer.app
+shield.afixer.app
+
+# ahcek.com
+ahcek.com
+
+# ai-dns-235.ru
+ai-dns-235.ru
+
+# aiec.vn
+adb.aiec.vn
+
+# airmaxcloud.uk
+dns.airmaxcloud.uk
+
+# aixxycode.id
+dns.aixxycode.id
+
+# akashperera.online
+dns.akashperera.online
+
 # alekberg
 dnsnl.alekberg.net
+
+# alematho.de
+agh.alematho.de
 
 # alidns
 dns.alidns.com
 
+# alleesph.online
+alleesph.online
+
+# almanasports.com
+adguard.almanasports.com
+
+# almir1904.eu
+dns.almir1904.eu
+
+# altapo.ru
+link.altapo.ru
+
+# altgr.xyz
+adguard.altgr.xyz
+
+# alu.dog
+adguard.alu.dog
+
+# alvosec.com
+dns.alvosec.com
+
+# alwynstudio.com.au
+dns.alwynstudio.com.au
+
+# americasnet.com.br
+kdgnkjho4od8w40.americasnet.com.br
+
+# aminetwork.biz
+adguard.aminetwork.biz
+
+# amlegion.org
+resolver1.amlegion.org
+
+# amscenter.net
+adguard.amscenter.net
+
+# an81dns.ru
+an81dns.ru
+
+# anbitech.com
+oradns.anbitech.com
+
 # andrews & arnold
 dns.aa.net.uk
+
+# andreykiv.com
+dns.andreykiv.com
 
 # angry.im
 doh.angry.im
 
+# angry.pp.ua
+angry.pp.ua
+
+# angrysky.ru
+angrysky.ru
+
+# anne-pierre.fr
+dns.anne-pierre.fr
+
 # anon.no
 dns.anon.no
+
+# antrekot.name
+antrekot.name
+
+# anudeep.me
+secure.anudeep.me
+
+# apachez.vip
+dns.apachez.vip
+
+# apemlegit.my.id
+d.apemlegit.my.id
+
+# apexhost.net
+adguard01.apexhost.net
+
+# apigw.online
+dns-sehat.apigw.online
+
+# apple.com
+doh.dns.apple.com
 
 # applewebkit.dev
 dns.applewebkit.dev
@@ -48,17 +332,114 @@ dns.applewebkit.dev
 # aquilenet dns
 dns.aquilenet.fr
 
+# arashi.eu.org
+arashi.eu.org
+
+# arashi.net.eu.org
+arashi.net.eu.org
+
+# archuser.org
+doh.archuser.org
+
+# area2.com
+dns-4f92fba5f9.area2.com
+
+# area2.com
+dns.area2.com
+
+# arkbotech.com
+dns.arkbotech.com
+
+# armadillodns.net
+doh.armadillodns.net
+
 # arnor.org
 nsec.arnor.org
+
+# artikel10.org
+dns.artikel10.org
+
+# arvilx.store
+dns.arvilx.store
+
+# as212683.net
+dns.as212683.net
+
+# asli.id
+doh.asli.id
 
 # asteri moon
 dns.asterimoon.com
 
+# asuscomm.com
+ddrneckk1.asuscomm.com
+
+# asysec.com
+dns.asysec.com
+
+# at9.eu
+iki.at9.eu
+
+# atakorah.com
+adguardhome.atakorah.com
+
+# atsilva.link
+atsilva.link
+
+# auapi.fun
+dns.auapi.fun
+
+# audet.cloud
+dns.audet.cloud
+
+# aura-shield.app
+dns.aura-shield.app
+
+# axaxa.fun
+axaxa.fun
+
+# ayrespace.cc
+adguard2.ayrespace.cc
+
+# azagra.dev
+home.azagra.dev
+
+# azatmutq.com
+vdsn-nl-2.azatmutq.com
+
+# azfar.my
+dns.azfar.my
+
+# azure.com
+sradg.eastus.cloudapp.azure.com
+
+# b-cdn.net
+doh1.b-cdn.net
+doh2.b-cdn.net
+
+# b612.me
+dns.b612.me
+
+# b72.com
+dns.b72.com
+
 # bazooki-infra.dev
 bazooki-infra.dev
 
+# beacon.dog
+beacon.dog
+
+# beardic.cn
+dns.beardic.cn
+
 # beatquantum
 beatquantum.com
+
+# bebasid.com
+dns.bebasid.com
+
+# beerun.ru
+ns.beerun.ru
 
 # belnet
 dns.belnet.be
@@ -66,39 +447,181 @@ dns.belnet.be
 # ben hocking
 dns.bmwhocking.com
 
+# benmeyer.net
+adblock.benmeyer.net
+
+# bermeitinger.eu
+dns.bermeitinger.eu
+
 # bezmezhau
 dns.bezmezhau.com
 
+# bgeneto.com
+dns.bgeneto.com
+
+# bitdefender.net
+dns.bitdefender.net
+fra-dns.bitdefender.net
+iow-dns.bitdefender.net
+
 # bitservices
 dns.bitservices.io
+
+# bitup.de
+dns.bitup.de
+
+# biuwk.com
+sgp1.dns.biuwk.com
+
+# blackaeros.ru
+resolver.blackaeros.ru
+
+# bladeforge.com
+nick.bladeforge.com
+
+# blahdns.com
+doh-de.blahdns.com
+
+# blahdns.com
+doh-sg.blahdns.com
+
+# blissdns.net
+us1.blissdns.net
+
+# blitarian.com
+doh.blitarian.com
+
+# blockerdns.com
+doh.blockerdns.com
 
 # blue shield umbrella
 rfree1.blue-shield.at
 rfree2.blue-shield.at
 
+# bluemood.me
+bluemood.me
+
+# boje8.me
+doh.boje8.me
+
+# bond.bz
+dns.bond.bz
+
+# brahma.world
+dns.brahma.world
+
+# bravedns.com
+bravedns.com
+
 # brembeck.cloud
 dns.brembeck.cloud
+
+# brianlee.fun
+ag.brianlee.fun
+
+# broaddy.com
+agh.broaddy.com
+
+# brudnowski.eu
+81xyz.brudnowski.eu
+
+# bt.com
+doh.bt.com
+
+# bugz.fr
+stratus.bugz.fr
+
+# burgas.pro
+dns.burgas.pro
+
+# businessconnect.com.tr
+test.businessconnect.com.tr
 
 # busold.ws
 dns.busold.ws
 
+# butterfly87.sbs
+dns.butterfly87.sbs
+
+# c0ntroller.de
+dns.c0ntroller.de
+
+# caksono.com
+aduhai.caksono.com
+
+# caliph.dev
+dns.caliph.dev
+
+# callies-online.site
+callies-online.site
+
 # canarypwn
 doh.aaaab3n.moe
+
+# carson-family.com
+dns.carson-family.com
 
 # caspervk.net
 dns.caspervk.net
 
+# cbio.top
+dns2.cbio.top
+
+# ccb-net.it
+doh.ccb-net.it
+
+# censurfridns.dk
+anycast.censurfridns.dk
+unicast.censurfridns.dk
+
+# censurfridns.nu
+anycast.censurfridns.nu
+unicast.censurfridns.nu
+
 # cert estonia
 dns.cert.ee
+
+# chadeyron.fr
+dns.chadeyron.fr
+
+# chalkychalk.com
+dns.chalkychalk.com
+
+# charitosnet.de
+cloudsrv.charitosnet.de
+
+# charraud.eu
+dns.charraud.eu
 
 # chenu.ch
 dns.chenu.ch
 
+# chilimac.net
+dns.chilimac.net
+
+# chillstice.com
+dns.chillstice.com
+
 # christer warén
 dns.christerwaren.fi
 
+# chromeina.top
+dns.chromeina.top
+
 # chunghwamc
 dns.chunghwamc.com
+
+# chungyu.com
+armjp.chungyu.com
+
+# chungyu.com
+oraclejp2.chungyu.com
+
+# cifra-dn.ru
+yandex.cloud.cifra-dn.ru
+
+# cippapp.com
+doh.cippapp.com
 
 # cira canadian shield family
 family.canadianshield.cira.ca
@@ -109,10 +632,28 @@ private.canadianshield.cira.ca
 # cira canadian shield protected
 protected.canadianshield.cira.ca
 
+# circl.lu
+dns.circl.lu
+
+# circumitor.de
+circumitor.de
+
 # cisco umbrella (opendns)
 doh.opendns.com
 doh.familyshield.opendns.com
 doh.umbrella.com
+
+# citrahost.com
+dns.citrahost.com
+
+# clanless.ovh
+dns.clanless.ovh
+
+# clanto.cloud
+dns.clanto.cloud
+
+# claptrap.me
+myagh.claptrap.me
 
 # cleanbrowsing
 doh.cleanbrowsing.org
@@ -120,12 +661,61 @@ doh.cleanbrowsing.org
 # cleveradmin
 dns1.techniverse.net
 
+# cloudbenders.fun
+cloudbenders.fun
+
+# cloudflare.com
+dns.cloudflare.com
+
 # cloudflare
 cloudflare-dns.com
 mozilla.cloudflare-dns.com
 security.cloudflare-dns.com
 family.cloudflare-dns.com
 dns64.cloudflare-dns.com
+
+# cloudku.technology
+voyage-s01.cloudku.technology
+
+# cloudku.technology
+voyage-s02.cloudku.technology
+
+# cloudmini.net
+adguard-us1.cloudmini.net
+adguard-vn2.cloudmini.net
+
+# cloudtrust.solutions
+dns.cloudtrust.solutions
+
+# cloudveil.org
+ca.doh.cloudveil.org
+
+# cloudveil.org
+us.doh.cloudveil.org
+
+# cloudycloudface.online
+adguard.cloudycloudface.online
+
+# cnetwork.cloud
+doh.cnetwork.cloud
+
+# codarbyte.de
+dns.codarbyte.de
+
+# coderoria.com
+dns.coderoria.com
+
+# cola16.app
+jpdns.cola16.app
+
+# conectarjdp.com
+doh.conectarjdp.com
+
+# connect-with.click
+connect-with.click
+
+# connect.fail
+dns.connect.fail
 
 # control d unfiltered
 freedns.controld.com
@@ -142,6 +732,30 @@ us.dns.cooldns.one
 # cooldns
 dns.cooldns.one
 
+# couli.fr
+adguardhome.fr.couli.fr
+
+# crabdance.com
+nrusimha.crabdance.com
+
+# cryptostorm.is
+cryptostorm.is
+
+# crystalyx.net
+dns.crystalyx.net
+
+# csa-rz.de
+dns.csa-rz.de
+
+# csaonline.de
+dns.csaonline.de
+
+# cubecloud.win
+webdav.cubecloud.win
+
+# cybergroove.net
+nanopi.cybergroove.net
+
 # cynthialabs
 dns.cynthialabs.net
 
@@ -151,25 +765,156 @@ odvr.nic.cz
 # d94.xyz
 dns.d94.xyz
 
+# daemon.za.net
+dns.daemon.za.net
+
+# dailydebian.com
+dns.dailydebian.com
+
+# dakerhel.shop
+adguard.dakerhel.shop
+
+# dallinbryce.com
+dns.dallinbryce.com
+
+# danamas.net
+dns.danamas.net
+
+# danielfreyr.com
+ire.danielfreyr.com
+
+# daryllswer.net
+dns-blr.daryllswer.net
+
+# data.haus
+mail.data.haus
+
+# datahata.by
+doh.datahata.by
+
 # datenquark.de
 dns.datenquark.de
+
+# dbankcloud.cn
+httpdns-browser.platform.dbankcloud.cn
+
+# dbankcloud.cn
+httpdns.platform.dbankcloud.cn
+
+# dbankcloud.com
+httpdns.platform.dbankcloud.com
+
+# dbase.in.rs
+adguard.dbase.in.rs
+
+# dchoe.com
+agh.dchoe.com
+agh2.dchoe.com
+
+# ddns.net
+sorephie-dns2.ddns.net
+wanam.ddns.net
+
+# ddnsgeek.com
+noads.ddnsgeek.com
+
+# deadsec.net
+dns.deadsec.net
+
+# decloudus.com
+dns.decloudus.com
+
+# dedyn.io
+andychan-dns.dedyn.io
+
+# deekshith.in
+dns.deekshith.in
+
+# deflectordns.com
+deflectordns.com
+
+# dekedin.me
+dns.dekedin.me
+
+# deldown.de
+dns.deldown.de
+
+# delton.site
+adg-s2.delton.site
+
+# delton.site
+adg-s3.delton.site
+
+# delton.site
+adg.delton.site
+
+# demon-inc.tw
+dns.demon-inc.tw
+
+# denypradana.com
+doh.denypradana.com
+
+# dervart.ru
+adguard.dervart.ru
 
 # dev-umbrellagov
 dns.dev-umbrellagov.com
 
+# devel.win
+adguard.devel.win
+
+# dewei.dev
+dns.dewei.dev
+
+# dhemant.observer
+dns.dhemant.observer
+
+# diarbagus.id
+dns.diarbagus.id
+
 # digitale gesellschaft
 dns.digitale-gesellschaft.ch
 
+# dionperera.com
+dns.dionperera.com
+
+# disacloud.com
+dns-telkominfra.disacloud.com
+
 # disconnect.app
 doh.disconnect.app
+
+# dismail.de
+fdns1.dismail.de
+
+# dismail.de
+fdns2.dismail.de
+
+# diylab.in
+adguard.diylab.in
 
 # dns over tor
 japan.dnsovertor.cc
 chuncheon.dnsovertor.cc
 seoul.dnsovertor.cc
 
+# dns-53.com
+dns.dns-53.com
+
+# dns-53.uk
+dns.dns-53.uk
+
+# dns-53.us
+dns.dns-53.us
+
+# dns-free.link
+dns-free.link
+
 # dns.digitalsize.net
 dns.digitalsize.net
+
+# dns.nic.in
+dns.nic.in
 
 # dns.sb
 doh.dns.sb
@@ -199,8 +944,32 @@ nz01.dns4me.net
 ie01.dns4me.net
 de01.dns4me.net
 
+# dns6.web.id
+dns6.web.id
+
+# dns64.de
+srv01.dns64.de
+srv02.dns64.de
+srv03.dns64.de
+srv04.dns64.de
+
+# dns8.org
+dns8.org
+
+# dnscry.pt
+ams01.dnscry.pt
+atl01.dnscry.pt
+dub01.dnscry.pt
+sao01.dnscry.pt
+
+# dnscrypt.ca
+dns1.dnscrypt.ca
+
 # dnsdoh
 dnsdoh.art
+
+# dnsflex.com
+doh-lb-ca-tor.dnsflex.com
 
 # dnsforge.de
 dnsforge.de
@@ -219,6 +988,15 @@ dnslow.me
 # dnspod
 dns.pub
 
+# dnswebvsn.com
+dnswebvsn.com
+
+# dobre.pt
+dns.dobre.pt
+
+# dogsmedia.de
+myfreedns.dogsmedia.de
+
 # doh.beauty
 doh.beauty
 
@@ -234,8 +1012,29 @@ doh.haus
 # doh.lv
 doh.lv
 
+# doh.pub
+doh.pub
+
+# doh.sb
+doh.sb
+
 # domreg.lt
 doh.domreg.lt
+
+# doranpierst.com.tr
+adguard.doranpierst.com.tr
+
+# doserver.top
+dns.doserver.top
+
+# dpdns.org
+dns.yalun.dpdns.org
+
+# dragonlab.work
+adguard.dragonlab.work
+
+# dremaxx.de
+dns.dremaxx.de
 
 # dremaxx no-adult
 family.dns.dremaxx.com
@@ -246,14 +1045,96 @@ open.dns.dremaxx.com
 # dshubham.xyz
 agh.dshubham.xyz
 
+# duckdns.org
+adg-home.duckdns.org
+adgrm.duckdns.org
+adguard-acros.duckdns.org
+adrubik.duckdns.org
+aesop8824.duckdns.org
+aks-doh.duckdns.org
+ananas-ns2.duckdns.org
+dabeeyow.duckdns.org
+dns.akuma-labs.duckdns.org
+gailhermes.duckdns.org
+gamdns.duckdns.org
+gatepro.duckdns.org
+gcpddns.duckdns.org
+hashemis1.duckdns.org
+hdnsvn.duckdns.org
+jonzalvo.duckdns.org
+kalwat.duckdns.org
+kubinet.duckdns.org
+mycactus.duckdns.org
+mycloud-dns.duckdns.org
+osu.duckdns.org
+private-personal.duckdns.org
+rsanchez88.duckdns.org
+site-2.duckdns.org
+site-3.duckdns.org
+wanttolearndns3.duckdns.org
+wired-guardian.duckdns.org
+x861g.duckdns.org
+yorodns.duckdns.org
+
+# dugi.io.vn
+dns.dugi.io.vn
+
 # dukun.de
 dukun.de
 
 # duröhre.de
 xn--durhre-yxa.de
 
+# duvy.me
+dns.duvy.me
+
+# duyyen.tk
+duyyen.tk
+
+# dynu.net
+adguard.ekhozie.dynu.net
+
+# dynu.net
+ccadguard.dynu.net
+
+# dz.ax
+adg.dz.ax
+
+# dzkji.cn
+dns.dzkji.cn
+
+# eaccelera.com
+safe.eaccelera.com
+
+# eaccelera.com
+safe01.eaccelera.com
+
 # easy hns
 dns.easyhns.com
+
+# echooff.xyz
+echooff.xyz
+
+# echpochmak-club.ru
+dns.echpochmak-club.ru
+
+# eddi.net
+dns.eddi.net
+
+# eddi.net
+doh.eddi.net
+
+# edison42.dev
+dns.edison42.dev
+
+# edns.my.id
+edns.my.id
+
+# egelhaus.de
+opennic-ns.egelhaus.de
+
+# eischmann.cz
+adguard.eischmann.cz
 
 # ekinao
 dns.ekinao.com
@@ -261,11 +1142,72 @@ dns.ekinao.com
 # elemental software
 dns.elemental.software
 
+# engineer-lib.ru
+dns.engineer-lib.ru
+
+# enginyring.com
+dnssec.dns.enginyring.com
+
+# eniqx.online
+s2.eniqx.online
+
 # envs.net
 dns.envs.net
 
+# enzomtp.party
+dns.enzomtp.party
+
+# eoghan-net.com
+adguard.eoghan-net.com
+adguard2.eoghan-net.com
+
+# epcot.fr
+dns.epcot.fr
+
+# eranext.net
+shield1.eranext.net
+
+# ero-sayhi.com
+agh.ero-sayhi.com
+
+# ersei.net
+doh.ersei.net
+
+# esegece.com family
+dns-family.esegece.com
+
+# esegece.com
+dns.esegece.com
+
+# esersoft.com
+adguard.esersoft.com
+
+# esnube.es
+dns.esnube.es
+
+# espresso-tasse.de
+dns.internal.espresso-tasse.de
+
+# eu.cc
+2178164b.vpn.obed.eu.cc
+
+# extrawdw.net
+dns.extrawdw.net
+
+# f1tech.info
+dns.f1tech.info
+
+# f97.xyz
+dns.f97.xyz
+
+# fabidouille.com
+dns.fabidouille.com
+
 # faked.org
 dns.faked.org
+
+# falkenthal.org
+dns.falkenthal.org
 
 # familiamv.net
 dnsvps.familiamv.net
@@ -273,18 +1215,49 @@ dnsvps.familiamv.net
 # fancyorg.at
 dns.fancyorg.at
 
+# faradns2.net
+faradns2.net
+
+# farewellkou.click
+farewellkou.click
+
 # farshidhakimy.de
 dns.farshidhakimy.de
+
+# fawz.de
+dns2.fawz.de
 
 # fdn - french data network
 ns0.fdn.fr
 ns1.fdn.fr
 
+# fengli.love
+beacon.fengli.love
+
 # feroz
 doh.li
 
-# ffmuc.net
+# Freie Netze München e.V.
 doh.ffmuc.net
+
+# fizz.studio
+dns.fizz.studio
+
+# fknw.de
+resolve.fknw.de
+
+# flashstart.com
+doh.flashstart.com
+
+# flatuslifir.is
+dns.flatuslifir.is
+
+# flm9.net
+dns01.flm9.net
+
+# flodns.net
+ns1.flodns.net
+ns2.flodns.net
 
 # floriantinney.de
 dns.floriantinney.de
@@ -292,14 +1265,79 @@ dns.floriantinney.de
 # foundation for applied privacy
 doh.applied-privacy.net
 
+# foxyfy.net
+es-ma.foxyfy.net
+ro-bu.foxyfy.net
+us-ny.foxyfy.net
+
+# franklinfamily.au
+wandana.franklinfamily.au
+
+# freeddns.org
+adblock.freeddns.org
+
+# freedynamicdns.org
+hebe.freedynamicdns.org
+
+# freyja.pw
+dns.freyja.pw
+
+# frguthrie.app
+dns.frguthrie.app
+
+# froth.zone
+dns.froth.zone
+
+# funil.de
+doh.funil.de
+
 # furrix vix
 dns.furrix.zone
 
 # futadns
 doh.futa.gg
 
+# futuredns.me
+dns.futuredns.me
+
+# g3.monster
+adg.g3.monster
+
+# gama.casa
+guard.gama.casa
+
 # gamban
 dns.gamban.com
+
+# gambini.org
+adguard.gambini.org
+
+# garymarek.me
+dns.garymarek.me
+
+# geili.me
+adg.geili.me
+
+# geohide.ru
+dns.geohide.ru
+
+# ginovs.nl
+dns.ginovs.nl
+
+# globalcloud.ir
+globalcloud.ir
+
+# glorydns.com
+dns.glorydns.com
+
+# glsoft.ai
+dns.glsoft.ai
+
+# goitoi.co
+dohsg.goitoi.co
+
+# goodbyegambling.com
+doh-primary-pool.goodbyegambling.com
 
 # google
 dns.google
@@ -307,8 +1345,44 @@ dns64.dns.google
 8888.google
 8.8.8.8
 
+# gord1402.xyz
+dns.gord1402.xyz
+
+# gosprout.org
+doh.fatucloud.gosprout.org
+
+# greatideasforlife.lol
+greatideasforlife.lol
+
+# green1052.com
+adguard.green1052.com
+
+# greenbridge.ai
+adguard.greenbridge.ai
+
+# greenwood.eu.org
+doh.greenwood.eu.org
+
+# griffioen.me
+dns.griffioen.me
+
+# grisumedia.de
+dnsblock.grisumedia.de
+
 # guardio
 dns.guard.io
+
+# guidocioni.it
+dns2.guidocioni.it
+
+# gumeniuk.com
+homedns.gumeniuk.com
+
+# gussguss.ovh
+dns.gussguss.ovh
+
+# h4nt3r.com
+adguard.h4nt3r.com
 
 # hafnova
 secure.hafnova.com
@@ -319,8 +1393,113 @@ wurzn.hagezi.org
 juuri.hagezi.org
 ctif.hagezi.org
 
+# hahnjo.de
+dns.hahnjo.de
+
+# haihost.net
+dns.haihost.net
+
 # hakase
 dns.haka.se
+
+# hakim.one
+dns.hakim.one
+
+# hanahira.dev
+dns.hanahira.dev
+
+# haneulo.com
+adguard.haneulo.com
+
+# hanmey.de
+dns.hanmey.de
+
+# hardon.cc
+connectdns.hardon.cc
+
+# haringstad.com
+resolver-eu.haringstad.com
+
+# hashtable.io
+cn-dns.hashtable.io
+
+# haynetwork.id
+gw1.dns.haynetwork.id
+
+# hd440.de
+mq.hd440.de
+
+# hdns.io
+query.hdns.io
+
+# he.net
+ordns.he.net
+
+# heeremans.net
+carolinareaper.heeremans.net
+
+# hellozhao.com
+dns.hellozhao.com
+
+# henriquemartins.top
+dns.henriquemartins.top
+
+# herkes.online
+herkes.online
+
+# hexxitcompany.com
+hexxitcompany.com
+
+# himedns.com
+himedns.com
+
+# hinet.net
+dns.hinet.net
+
+# hitian.me
+hitian.me
+
+# hker.me
+jpdns.hker.me
+
+# hoangcongchuc.com
+adguard.hoangcongchuc.com
+
+# hocit.xyz
+dns.hocit.xyz
+
+# hoerli.net
+pihole1.hoerli.net
+
+# hoerli.net
+pihole3.hoerli.net
+
+# holzmannclouddns.de
+cloud2.holzmannclouddns.de
+
+# home-albrecht.com
+dns4.home-albrecht.com
+
+# home-albrecht.com
+dns5.home-albrecht.com
+
+# homeanywhere.org
+pi.homeanywhere.org
+
+# hopto.org
+moidns.hopto.org
+
+# horcrux.vip
+dns.horcrux.vip
+
+# hosted-by-vdsina.ru
+v1552270.hosted-by-vdsina.ru
+
+# hosterra.tech
+doh.hosterra.tech
+
+# hostingim.com
+dns.hostingim.com
 
 # hostuxdns standard
 dns.hostux.net
@@ -328,21 +1507,249 @@ dns.hostux.net
 # hostuxdns
 dns.hostux.net
 
+# hpitto.com
+freemnt.hpitto.com
+
+# hshh.org
+hshh.org
+
+# huaweicloud.com
+httpdns.huaweicloud.com
+
+# hub.com.de
+dns.hub.com.de
+
+# hugang8.cn
+doh.hugang8.cn
+
+# hunga1k47.com
+ads.hunga1k47.com
+
+# hunga1k47.win
+ads.hunga1k47.win
+
 # huque
 doth.huque.com
+
+# huth.nu
+dns.huth.nu
+
+# hva.li
+dns.hva.li
+
+# i2pd.xyz
+opennic2.i2pd.xyz
+
+# i81.ru
+dns.vpn.i81.ru
+
+# iakovf1.com
+dns.iakovf1.com
+
+# iamanuragh.in
+dns.iamanuragh.in
+
+# iblockads.net
+dns.iblockads.net
+
+# ibmcloud.top
+dns-us.ibmcloud.top
+
+# ignorelist.com
+myrdlo.ignorelist.com
+
+# ihaveacloud.com
+dns.ihaveacloud.com
+
+# imbuffering.com
+noads.imbuffering.com
+
+# immanuelschaffer.de
+dns.immanuelschaffer.de
+
+# immerda.ch
+doh.immerda.ch
 
 # in-berlin
 dns1.in-berlin.de
 dns2.in-berlin.de
 
+# in3377.top
+ai.in3377.top
+
 # inforlogia
 dns.inforlogia.com
+
+# infracell.net
+doh.infracell.net
+
+# infrapod.nl adguard
+adguard.infrapod.nl
+
+# innet.id
+ad.innet.id
+
+# inpssh.online
+inpssh.online
+
+# inria.fr
+qlf-doh.inria.fr
+
+# institutobancario.edu.mx
+adblocker.institutobancario.edu.mx
+
+# int0x80.xyz
+dns.int0x80.xyz
 
 # internet initiative japan
 public.dns.iij.jp
 
+# irumatech.com
+dns1.irumatech.com
+
+# itclogic.cloud
+adguard.itclogic.cloud
+
+# itsec.my.id
+dns-idx1.itsec.my.id
+
+# itsec.my.id
+dns-idx2.itsec.my.id
+
+# itsec.my.id
+dns-sgx1.itsec.my.id
+
+# iyn.one
+ag.iyn.one
+
+# jabber-germany.de
+jabber-germany.de
+
+# jabertechnologies.ch
+adg.jabertechnologies.ch
+
+# jabs-cloudarchitekt.de
+dns.office.jabs-cloudarchitekt.de
+
+# jackyes.ovh
+jackyes.ovh
+
+# jaimeherrera.me
+dns.jaimeherrera.me
+
+# jallais.dev
+dns.jallais.dev
+
+# jaydub.cloud
+adguard.jaydub.cloud
+
+# jcdns.fun
+jcdns.fun
+
+# jeroenvanoploo.nl
+dns.jeroenvanoploo.nl
+
+# jeserga.es
+dns.jeserga.es
+
+# jeserga.es
+dns1.jeserga.es
+
+# jinwoo.dev
+dns.jinwoo.dev
+
+# jiyi.eu
+dns.jiyi.eu
+
+# jkey.in
+dns.jkey.in
+
+# jnraptor.net
+green2.jnraptor.net
+
+# jodatacenter.com
+adguard.jodatacenter.com
+
+# joey01245.nl
+dns.joey01245.nl
+
+# johndave.me
+dns.johndave.me
+
+# johneldenring.lol
+johneldenring.lol
+
+# joindns4.in
+dns.joindns4.in
+
+# jpr.space
+addns.jpr.space
+
+# jsanagustin.net
+adguard1.jsanagustin.net
+
+# jsanagustin.net
+adguard1.njy.jsanagustin.net
+
+# jsd.web.id
+dns.jsd.web.id
+
+# jstockley.com
+dns.jstockley.com
+
+# jujuland.net
+addns.jujuland.net
+
+# justincounts.com
+ad.justincounts.com
+
+# jvpatel.com
+adguard.jvpatel.com
+
+# k3nny.fr
+dns.k3nny.fr
+
+# kacike.cl
+agh.kacike.cl
+
+# kamilszczepanski.com
+dns.kamilszczepanski.com
+
+# kantinyoyok.xyz
+adguard.kantinyoyok.xyz
+
 # kapite.in
 dns.kapite.in
+
+# karadag.me
+dns.karadag.me
+
+# karrie.software
+dns.karrie.software
+
+# kasbot.net
+adguard.kasbot.net
+
+# kavkaz.monster
+kavkaz.monster
+
+# kawa.tf
+dns.kawa.tf
+
+# kazhdom.ir
+adgaurd.kazhdom.ir
+
+# kebree.fr
+dns.kebree.fr
+
+# Keke OpenNIC
+doh.kekew.info
+
+# kekew.racing
+doh.kekew.racing
+
+# kempkens.org
+dns.kempkens.org
 
 # kernel error
 dns.kernel-error.de
@@ -350,14 +1757,71 @@ dns.kernel-error.de
 # kescher
 dns.kescher.at
 
+# keskonet.com
+dns.keskonet.com
+
+# ketan.dev
+pihole.aws.ketan.dev
+
+# kidzonet.io
+doh.kidzonet.io
+
+# kikis-cloud-services.uk
+dns.kikis-cloud-services.uk
+
+# kipp.cool
+noad.kipp.cool
+
+# klcd.eu
+dns1.klcd.eu
+
+# ko-18948-tr.xyz
+ko-18948-tr.xyz
+
 # koala
 dns.koala.us.to
+
+# kobo.dev
+dns.kobo.dev
+
+# kombaina.com
+kombaina.com
+
+# komeho.info
+lorc17-dns.komeho.info
+
+# kooman.org
+doh.kooman.org
+
+# kopcm.ru
+kopcm.ru
+
+# korzhyk.pp.ua
+dns.korzhyk.pp.ua
 
 # kosan
 dns.kosan.moe
 
+# kosein.dev
+doh.kosein.dev
+
+# kozow.com
+mechanikdns.kozow.com
+
 # krctech.dev
 adblock.krctech.dev
+
+# krol.cloud
+dns.krol.cloud
+
+# kukal.cz
+dns.kukal.cz
+
+# kuuhaku.moe
+dns.kuuhaku.moe
+
+# kxy.ink
+dns.kxy.ink
 
 # l337.site
 dns.l337.site
@@ -365,8 +1829,53 @@ dns.l337.site
 # la contre-voie
 doh.lacontrevoie.fr
 
+# landropunk.xyz
+adguard.landropunk.xyz
+
+# lavir.com
+dns.lavir.com
+
 # le_dns
 ledns.eu
+
+# leadmon.net
+adguard1.leadmon.net
+
+# leadmon.net
+adguard2.leadmon.net
+
+# lekdijk.online
+externalmobiel.lekdijk.online
+
+# lekun.me
+sndkcuf.lekun.me
+
+# lekun.me
+sndkcuf2.lekun.me
+
+# lermer.nl
+dns.lermer.nl
+
+# lethanh.mom
+dns.lethanh.mom
+
+# lexiaoyao.party
+vmrack.lexiaoyao.party
+
+# lexnet.cy
+dns.lexnet.cy
+
+# lezainski.com
+br2.lezainski.com
+
+# lezainski.com
+dns2.lezainski.com
+
+# lgprk.com
+dns.lgprk.com
+
+# lgprk.com
+nd.lgprk.com
 
 # liberador.net
 dns.liberador.net
@@ -377,17 +1886,108 @@ doh.libredns.gr
 # libredns
 doh.libredns.gr
 
+# lifeisa.live
+lifeisa.live
+
+# lildinosaur.com
+dns.lildinosaur.com
+
+# limitlessas.no
+dns.limitlessas.no
+
+# lintasjrg.xyz
+adg.lintasjrg.xyz
+
+# liquidtelecom.net
+africadns1.liquidtelecom.net
+africadns2.liquidtelecom.net
+
+# lista.my.id
+dns.lista.my.id
+
+# listo.click
+dns.listo.click
+
+# lithvik.com
+dns.lithvik.com
+
+# lmir.info
+dns.lmir.info
+
 # loadlow.me
 loadlow.me
 
 # lobbygod
 dns.lobbygod.com
 
+# localhostaddr.biz.id
+ytta.localhostaddr.biz.id
+
+# lordsalty.com
+lordsalty.com
+
+# lothuscorp.com.br
+lothuscorp.com.br
+
+# lsho.top
+dns.lsho.top
+
+# luan.contact
+dns1.luan.contact
+
+# luismm2311.com
+dns.luismm2311.com
+
 # luma medien
 dns.luma-medien.com
 
+# lumusimc.co.uk
+guard.lumusimc.co.uk
+
+# lunar-dns.de
+lunar-dns.de
+
+# lvolland.fr
+dns.lvolland.fr
+
+# m-it.ro
+addns1.m-it.ro
+
+# magicaobscura.de
+mimir.magicaobscura.de
+
+# maherhost.uk
+maherhost.uk
+
+# maolaohei.xyz
+dns.maolaohei.xyz
+
+# mapledns.net
+pidoh.mapledns.net
+
+# maqgie.xyz
+maqgie.xyz
+
 # marasov.id
 dns.marasov.id
+
+# marbledfennec.net
+dns.marbledfennec.net
+
+# marschi.de
+ag.marschi.de
+
+# marschi.de
+dns.marschi.de
+
+# mask.ad
+extra.mask.ad
+
+# mask.ad
+standard.mask.ad
+
+# maskab.com
+doh.maskab.com
 
 # masters of cloud
 masters-of-cloud.de
@@ -395,14 +1995,137 @@ masters-of-cloud.de
 # mateo.ovh
 dns.mateo.ovh
 
+# mathewakhil.online
+dns.mathewakhil.online
+
+# maxlichuan.top
+maxlichuan.top
+
+# maybe.icu
+dns.maybe.icu
+
 # mayx
 dns.mayx.eu.org
+
+# mcasviper.de
+doh.mcasviper.de
+
+# mcfly.lol
+void.mcfly.lol
 
 # meddy94.de
 adguard.meddy94.de
 
+# meeo.win
+dns.meeo.win
+
+# mefodievka.top
+dns.mefodievka.top
+
+# melvin2204.nl
+dns.melvin2204.nl
+
+# meshkov.info
+testaghome.meshkov.info
+
+# mfimail.eu
+mfimail.eu
+
+# mfud.net
+dns.mfud.net
+
+# mh4ckt3mh4ckt1c4s.xyz
+dns.mh4ckt3mh4ckt1c4s.xyz
+
+# miao.ninja
+next.miao.ninja
+
+# michelo.cl
+dns.michelo.cl
+
+# mihanentalpo.me
+agh.mihanentalpo.me
+
+# mihanentalpo.me
+dns.mihanentalpo.me
+
+# mikeliu.org
+dns.mikeliu.org
+
+# mikrotikrumahan.my.id
+dns.mikrotikrumahan.my.id
+
+# miracloud.fr
+guard.miracloud.fr
+
+# miskos.eu
+prg.miskos.eu
+
 # mmmalia.com
 doh.mmmalia.com
+
+# moamao.shop
+moamao.shop
+
+# mochalka.com
+dns.mochalka.com
+
+# moonssif.com
+dns.moonssif.com
+
+# mooo.com
+helsh0ru5.mooo.com
+
+# moraes.tech
+dns.moraes.tech
+
+# morbitzer.de
+morbitzer.de
+
+# morpheion.space
+doh.morpheion.space
+
+# mresquire.com
+mresquire.com
+
+# mstolik.org
+dns.mstolik.org
+
+# mtsoln.com
+ns.mtsoln.com
+
+# muellerstech.de
+dns.muellerstech.de
+
+# mullvad.net
+dns.mullvad.net
+
+# mullvad.net
+doh.mullvad.net
+
+# murgi.de
+dns.murgi.de
+
+# musikantit.fi
+dns.musikantit.fi
+
+# musor-tko.ru
+triton.musor-tko.ru
+
+# muzmx.online
+dns.muzmx.online
+
+# my-softwares.me
+dns.my-softwares.me
+
+# my1stps.ru
+adghres.my1stps.ru
+
+# myaddr.io
+filter.myaddr.io
+
+# mydas.online
+dns.mydas.online
 
 # mydns.network uncensored
 freedom.mydns.network
@@ -412,8 +2135,32 @@ paranoia.mydns.network
 adblock.mydns.network
 family.mydns.network
 
+# myhomezoo.com
+dns.myhomezoo.com
+
+# myon.lu
+blackhole.myon.lu
+
+# mywire.org
+dnsmm.mywire.org
+
 # mzj technology
 dns.mzjtechnology.com
+
+# n00b.fr
+pdns1.n00b.fr
+
+# naamva.ru
+dns.naamva.ru
+
+# najiakeji.top
+najiakeji.top
+
+# narl.app
+dns.narl.app
+
+# nasaud.info
+adguard.nasaud.info
 
 # nashkan.net
 ae-fuj-w-p-1.nashkan.net
@@ -424,11 +2171,36 @@ ro-buc-w-p-1.nashkan.net
 sg-w-p-1.nashkan.net
 us-nyc-w-p-1.nashkan.net
 
+# nbivan.es
+dns.nbivan.es
+
 # neeb.it
 dns.neeb.it
 
+# neon0404.space
+adguard.neon0404.space
+
+# netvolante.jp
+tlan.aa1.netvolante.jp
+
+# netvpn.net
+dns.netvpn.net
+
+# nexific.it
+doh.luigi.nexific.it
+
 # nextdns
 dns.nextdns.io
+
+# nguyendn.com
+dns.nguyendn.com
+
+# nhgnet.de
+dns1.nhgnet.de
+dns2.nhgnet.de
+
+# nic.lv
+doh.nic.lv
 
 # nick slowinski
 dns.nick-slowinski.de
@@ -436,26 +2208,185 @@ dns.nick-slowinski.de
 # nicolas dorriere
 doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr
 
+# nieto.app
+dns.nieto.app
+
+# niko-sem.com
+dnx.niko-sem.com
+
+# ningkelle.id
+dns.ningkelle.id
+
+# niyawe.de
+doh.niyawe.de
+
 # njalla
 dns.njal.la
+
+# noadsdomain.space
+noadsdomain.space
+
+# nodoa.me
+dns.nodoa.me
+
+# nominal.network
+dns.nominal.network
+
+# nomu.pw
+ttag.dns.nomu.pw
+
+# nonf1.com
+d.nonf1.com
+
+# nordthreatprotection.com cybersec
+dns-cybersec.nordthreatprotection.com
+
+# nordthreatprotection.com malwaresec
+dns-malwaresec.nordthreatprotection.com
+
+# nordvpn.com
+dns1.nordvpn.com
+dns2.nordvpn.com
+
+# noridev.moe
+3.local-dns.noridev.moe
+
+# novali.date
+dns.novali.date
 
 # novg.net
 dns.novg.net
 
+# npe.bz
+dns.npe.bz
+
+# ns.cd
+ns.cd
+
+# ns.net.kg
+ns.net.kg
+
+# ns71.net
+dnscache0.ns71.net
+
+# nubecita.biz
+dns.nubecita.biz
+
+# nukys.ca
+doh.nukys.ca
+
 # null31
 ibuki.cgnat.net
+
+# nullgate.net
+dns.nullgate.net
+
+# oco-lae.my.id
+doh.oco-lae.my.id
+
+# octoworld.fr
+dns.octoworld.fr
+
+# ofdoom.net
+dns.ofdoom.net
+
+# okgo4.net
+home.okgo4.net
+
+# oliverweinhold.de
+dns.oliverweinhold.de
+
+# oliviertv.co.za
+dns.oliviertv.co.za
+
+# olpploiopkuyhiopsfrt.info
+dns.olpploiopkuyhiopsfrt.info
 
 # omada
 dns.omada.cafe
 
+# omee4.ru
+dns.omee4.ru
+
+# onedns.net
+doh.onedns.net
+
+# onlyjsmylord.org
+d.onlyjsmylord.org
+
+# ooroot.com
+jp2.ooroot.com
+kr1.ooroot.com
+kr2.ooroot.com
+sg2.ooroot.com
+
 # openbld.net
 ada.openbld.net
+
+# opendns.one
+opendns.one
+
+# opendoh.com adblock
+adblock.opendoh.com
+
+# opendoh.com
+dns.opendoh.com
 
 # openloop
 ag.apollohct.com
 
+# opennameserver.org
+ns1.opennameserver.org
+ns2.opennameserver.org
+
+# oryxlabs.com
+dns.oryxlabs.com
+
+# osmenoga.com
+dns.osmenoga.com
+
+# ostfriese.org
+dns.ostfriese.org
+
+# ota.moe
+adguard2.ota.moe
+
+# otezz.net
+dns.otezz.net
+
+# otrofda.nl
+adf-118.neta.otrofda.nl
+
+# ozer.im
+1a.ns.ozer.im
+1b.ns.ozer.im
+
+# p3k.sk
+dns.p3k.sk
+
+# p55k.com
+dns.p55k.com
+
+# pacificmonster.com
+dns.pacificmonster.com
+
+# pad3w.pp.ua
+pad3w.pp.ua
+
 # paesadns
 dns.paesa.es
+
+# panszelescik.pl
+dns.panszelescik.pl
+
+# paradise-human.shop
+paradise-human.shop
+
+# pari.network
+dns.pari.network
+
+# pastorov.ru
+dns.pastorov.ru
 
 # paulo
 dns.paulo.nom.za
@@ -463,18 +2394,154 @@ dns.paulo.nom.za
 # pavol decky
 dns.decky.eu
 
+# paxavemedia.com
+dns.paxavemedia.com
+
+# pb2004.pl
+vps-ovh.pb2004.pl
+
+# pccoach.nl
+dns.pccoach.nl
+
+# peb-schmidt.de
+dns.peb-schmidt.de
+
+# pepetio.xyz
+pepetio.xyz
+
+# persiannit.net
+darya.persiannit.net
+
+# pesaventofilippo.com
+dns.pesaventofilippo.com
+
+# peterge.de
+adgh-fj73eq29hrgf37278.peterge.de
+
+# phil74.fr
+adguard.phil74.fr
+
+# phillipjberry.net
+dns.phillipjberry.net
+
+# pierzchlewicz.pl
+dns.pierzchlewicz.pl
+
+# pieterdherde.com
+dns.pieterdherde.com
+
+# pine-home.de
+dns.pine-home.de
+
+# plaawan.uk
+doh.plaawan.uk
+
 # plan9-dns
 kronos.plan9-dns.com
 helios.plan9-dns.com
 
+# pleymor.com
+dns.pleymor.com
+
+# plonknet.com
+gaia.plonknet.com
+uranus.plonknet.com
+
 # plumedns
 privacy.plumedns.com
+
+# polatarasan.com.tr
+dns.polatarasan.com.tr
+
+# polisitogel.beauty
+polisitogel.beauty
+
+# polisitogel.hair
+polisitogel.hair
+
+# pooblet.co.za
+pooblet.co.za
+
+# porteii.com
+dns.porteii.com
+
+# porteii.com
+dns2.porteii.com
+
+# ppppparas.top
+adguard.ppppparas.top
 
 # practically unhackable
 dns.practicallyunhackable.com
 
+# prajwolbikramadhikari.com.np
+dns.prajwolbikramadhikari.com.np
+
+# privacy-dns.pw
+las-vegas.privacy-dns.pw
+luxembourg.privacy-dns.pw
+romania.privacy-dns.pw
+switzerland.privacy-dns.pw
+
+# privacy-dns.pw
+united-arab-emirates.privacy-dns.pw
+
+# privatebard.com
+privatebard.com
+
+# privatedns.org
+freewhitelists.privatedns.org
+
+# privatenode.ru
+test.privatenode.ru
+
+# privateservices.pro
+dns.privateservices.pro
+
+# privex.io
+nl.dns.privex.io
+
+# project-evoex.de
+project-evoex.de
+
+# prosto-helper.ru
+dns.prosto-helper.ru
+
+# pttien.id.vn
+dns.pttien.id.vn
+
 # publicarray dns.seby.io
 doh.seby.io
+
+# puregeni.us
+dns-privacy.puregeni.us
+
+# puregeni.us
+dns-uk.puregeni.us
+
+# pwhs.app
+dns.pwhs.app
+
+# pygos.space
+pygos.space
+
+# pyry.me
+doh.pyry.me
+
+# pzhg.me
+at.pzhg.me
+
+# pzhg.me
+vpsus3.pzhg.me
+
+# qpt.one
+dns2.qpt.one
+
+# qqmcfw.tech
+qqmcfw.tech
+
+# qrtz.club
+dns.qrtz.club
 
 # quad9 no filter
 dns10.quad9.net
@@ -485,6 +2552,9 @@ dns9.quad9.net
 dns11.quad9.net
 dns12.quad9.net
 
+# quic.lol
+quic.lol
+
 # quiet rocks
 dns.quiet.rocks
 
@@ -492,11 +2562,59 @@ dns.quiet.rocks
 dog.dns.qwer.pw
 tiger.dns.qwer.pw
 
+# qzz.io
+dns.thouse.qzz.io
+
+# rabenhain.net
+ginnungagap.rabenhain.net
+
+# radiofisik.ru
+dns.radiofisik.ru
+
+# ral9005.org
+ns.ral9005.org
+
+# rasp.tv
+emby.rasp.tv
+
+# ravdns.com
+ns2.ravdns.com
+
+# raynathus.com.br
+adguard.raynathus.com.br
+
+# razor1911.xyz
+azure.razor1911.xyz
+
+# rdekuyper.nl
+adguard.rdekuyper.nl
+
+# rdnls.ru
+1.rdnls.ru
+
 # redhosting.com.ar
 dns.redhosting.com.ar
 
+# redvau.lt
+dns.redvau.lt
+
+# refined.pro
+cdn.refined.pro
+
 # regiopolis.cloud
 regiopolis.cloud
+
+# reitmeier.me
+dns.reitmeier.me
+
+# reolinks.ru
+dns.reolinks.ru
+
+# repinger.com
+dns.repinger.com
+
+# res.wang
+x.res.wang
 
 # restena
 dnspub.restena.lu
@@ -507,17 +2625,180 @@ dns.retakecs.com
 # rethinkdns
 sky.rethinkdns.com
 
+# rewire.bd
+dns.rewire.bd
+
+# rezhajul.io
+doh.rezhajul.io
+
+# rezyro.com
+newd.rezyro.com
+
+# rferee.dev
+resolver.rferee.dev
+
+# rhscz.eu
+dns.rhscz.eu
+
+# rin.sh
+dns.rin.sh
+
+# rinux.win
+dns.rinux.win
+
+# rjls.me
+dns.rjls.me
+
+# rl-analytix.de
+dns.rl-analytix.de
+
+# rm-ni.uk
+zetland.rm-ni.uk
+
+# rm-rf.cloud
+sudo.rm-rf.cloud
+
 # robingroppe.de
 dns.rbn.gr
+
+# rocksdns.ovh
+dns2.rocksdns.ovh
 
 # roedel.cloud
 dns.roedel.cloud
 
+# rokian.net
+vps.rokian.net
+
+# rootax.org
+vps1.rootax.org
+vps2.rootax.org
+
+# rotunneling.net
+dns.rotunneling.net
+
+# roycom.win
+roycom.win
+
+# rsaikat.com
+o.rsaikat.com
+
+# rudolphdesigns.com
+rudolphdesigns.com
+
+# rueiliu.space
+adg.rueiliu.space
+
+# russel053.com
+agh-yz.russel053.com
+
+# sa-sa.eu
+doh.sa-sa.eu
+
+# sabzipolobamahi.nl
+sabzipolobamahi.nl
+
+# saferbfc.org
+dns1.saferbfc.org
+dns2.saferbfc.org
+
 # safeserve
 safeservedns.com
 
+# safesurfer.io
+doh.safesurfer.io
+
+# sainternet.xyz
+dns.sainternet.xyz
+
+# sakura.ne.jp
+tk2-404-43267.vs.sakura.ne.jp
+
+# salamwarsi.com
+shz.salamwarsi.com
+
+# sarak.as
+dns.sarak.as
+
+# sarakas.net
+dns.sarakas.net
+
+# sarilouis.com
+dns.sarilouis.com
+
+# sascha-rabold.de
+sascha-rabold.de
+
+# saschagaspar.net
+dns.homenet.saschagaspar.net
+
+# sbdns.co.in
+sbdns.co.in
+
+# schulhelfer-mathe-deutsch.de
+schulhelfer-mathe-deutsch.de
+
+# scott-smith.us
+dns.scott-smith.us
+
+# scott.ovh
+dns.scott.ovh
+
+# seaotter.cc
+dns.seaotter.cc
+
+# searom.ovh
+dns.searom.ovh
+
+# sec511.com
+dns.sec511.com
+
+# securahost.ca
+yavin.securahost.ca
+
+# semia-infra.net
+korridor.semia-infra.net
+
+# senthil.us
+adguard.senthil.us
+
+# server.my.id
+agh1.server.my.id
+agh2.server.my.id
+agh3.server.my.id
+dns1.server.my.id
+
+# servis4u.top
+servis4u.top
+
+# servizimv.it
+dns.servizimv.it
+
+# sev.monster
+dns.sev.monster
+
+# shabi.icu
+d2.shabi.icu
+
+# shareworx.net
+dns.shareworx.net
+
+# shecan.ir
+dns.shecan.ir
+free.shecan.ir
+
 # shoupperuser.com
 adguard.shoupperuser.com
+
+# shurakenas.ru
+penetrator.shurakenas.ru
+villi.shurakenas.ru
+
+# shutgaming.net
+adguard.shutgaming.net
+
+# sildom.me
+dns.sildom.me
 
 # silen.org
 dns.silen.org
@@ -525,53 +2806,367 @@ dns.silen.org
 # simplylinux.ch
 dns.simplylinux.ch
 
+# sitdns.com
+sitdns.com
+
+# siudzinski.net
+moto.adg.siudzinski.net
+sams.adg.siudzinski.net
+
 # skrep.eu
 dns.skrep.eu
+
+# skrep.in
+dns.skrep.in
+
+# sktr.com.tr
+dns.sktr.com.tr
+
+# sledge.cc
+dns.sledge.cc
+
+# sleziona.org
+homeguard.sleziona.org
 
 # slinkyman.net
 dns.slinkyman.net
 
+# slowb.ro
+dns1.slowb.ro
+
 # smartguard
 dns.smartguard.io
+
+# sneakypanda.org
+dns.sneakypanda.org
+
+# snow-sugar.net
+home.snow-sugar.net
+
+# snrka.ru
+ag.snrka.ru
+
+# soeda.jp
+ns-child.soeda.jp
+
+# softcloud.pe
+adguardhome.softcloud.pe
+
+# softpirws.space
+softpirws.space
+
+# solutionsbest.de
+ns.solutionsbest.de
+
+# spacedns.org
+spacedns.org
+
+# spacework.com.mx
+adg.spacework.com.mx
+
+# spairum.my.id
+doh.spairum.my.id
+
+# spectrum.com
+doh-01.spectrum.com
+
+# spectrum.com
+doh-02.spectrum.com
+
+# spectrum.com
+doh-03.spectrum.com
+
+# spirio.fr
+dns.spirio.fr
+
+# spv.gg
+hades001.spv.gg
+
+# sre.ovh
+adguard.sre.ovh
+
+# srinivasrao.co.in
+dns.srinivasrao.co.in
+
+# srv-pro.de
+resolve.srv-pro.de
+
+# srv-pro.de
+resolve02.srv-pro.de
+
+# ssrahul96.xyz
+ag.ssrahul96.xyz
+
+# sstomp.nl
+dns.sstomp.nl
 
 # startup stack
 dns.startupstack.tech
 
+# stealbit.com
+adguard.stealbit.com
+
+# stealbit.com
+adguard2.stealbit.com
+
+# stelledge.com
+sg2.stelledge.com
+
 # stirringphoto.com
 dns.stirringphoto.com
+
+# stormycloud.org
+dns.stormycloud.org
+
+# struchkov.dev
+dns.struchkov.dev
+
+# stud.cloud
+dns.stud.cloud
+
+# sublime9.xyz
+doh.sublime9.xyz
+
+# suche.org
+doh.suche.org
 
 # sunet dns
 resolver.sunet.se
 
+# sunnygyl.com
+sunnygyl.com
+
+# sunryu.site
+agha.sunryu.site
+
+# supercluster.io
+dns.supercluster.io
+
+# surfbelow.com
+surfbelow.com
+
+# sv-zauner.at
+dns.sv-zauner.at
+
+# swagatosikdar.in
+swagatosikdar.in
+
+# sweethome.in.eu.org
+sweethome.in.eu.org
+
+# swhome.by
+vps.swhome.by
+
 # switch
 dns.switch.ch
+
+# sy.st
+dns.sy.st
+
+# syaifullah.com
+dns.syaifullah.com
+
+# synology.me
+ibksturm.synology.me
+
+# sytes.net
+ancv.sytes.net
+
+# sytes.net
+nsnacho.sytes.net
+
+# sytes.net
+virmamp33.sytes.net
 
 # sz dns
 doh.sz-dns.com
 
+# szpadel.ovh
+dns.szpadel.ovh
+
+# t53.de
+dns.t53.de
+
+# talesam.org
+dn5.talesam.org
+
+# tartanbahn.eu.org
+tartanbahn.eu.org
+
+# teaminfo.fr
+dns.teaminfo.fr
+
+# tebinulrich.de
+dns.home.tebinulrich.de
+
+# technicule.info
+vpn.technicule.info
+
+# technostriker.com
+dns.technostriker.com
+
+# techsakh.ru
+agh.techsakh.ru
+
+# teej.xyz
+thakkali.teej.xyz
+
+# tehnopron.org
+nidns.tehnopron.org
+
 # telekom deutschland
 dns.telekom.de
+
+# telesterion.de
+guard.telesterion.de
+
+# tenclubamst.ru
+tenclubamst.ru
+
+# terabit.net.id
+homelab.terabit.net.id
+
+# terumi.club
+dns.soldier.terumi.club
+
+# tesem.dog
+dns.tesem.dog
+
+# tetnet.net
+adguard.tetnet.net
+
+# texaslaptoprepair.com
+playjp2.texaslaptoprepair.com
+
+# tezoi.com
+cloud.tezoi.com
 
 # thegreatazizi all
 dns.theazizi.ir
 
+# theil.dev
+adguard.theil.dev
+
+# therifleman.name
+dns.therifleman.name
+
+# therman.eu
+ads.therman.eu
+
+# thethorsens.org
+blocker.thethorsens.org
+
+# thinkbluedata.com
+dns.thinkbluedata.com
+
+# tiags.fr
+adguard.tiags.fr
+
 # tiarap
 doh.tiar.app
+
+# timedns.net
+timedns.net
+
+# timefine.org
+ad.timefine.org
 
 # tipsycoffee
 dns.tipsy.coffee
 
+# titov.cz
+dns.titov.cz
+
+# tkhome.nl
+dns.tkhome.nl
+
 # tls-data.de
 dns.tls-data.de
 
+# tlzovo.com
+tlzovo.com
+
+# toairs.com
+d.toairs.com
+
+# tonic3.com
+dns.tonic3.com
+
+# tooli.ca
+dot.tooli.ca
+
+# tri-dns.net
+tri-dns.net
+
+# truckbel.com
+apps.truckbel.com
+
+# truckbel.com
+yuno.truckbel.com
+
+# tschoerner.eu
+dns.server2.tschoerner.eu
+
+# tsmu.co.id
+doh.tsmu.co.id
+
+# ttlme.org
+dns.b.ttlme.org
+
+# tujenasnaszato.xyz
+tujenasnaszato.xyz
+
+# twilightparadox.com
+adg.twilightparadox.com
+
+# twnic.tw
+dns.twnic.tw
+
+# twoncorgi.su
+twoncorgi.su
+
+# tzockt.beer
+ad.tzockt.beer
+
+# ublockdns.com
+ublockdns.com
+
+# ujwie.co
+blokuj.ujwie.co
+
+# ulbricht.cloud
+adguard.ulbricht.cloud
+
+# ulfhednar.ru
+rb750gr3.ulfhednar.ru
+
+# ultratop.icu
+d.svc.ultratop.icu
+
+# uncensoreddns.dk
+anycast.uncensoreddns.dk
+unicast.uncensoreddns.dk
+
 # uncensoreddns
 anycast.uncensoreddns.org
+
+# understandingcyber.co.uk
+dns1.understandingcyber.co.uk
+
+# unerror.network
+dns.unerror.network
+
+# unpak.ac.id
+dns.unpak.ac.id
 
 # unruly citizen
 xyz01-srv.unrulycitizen.com
 
 # unx.io
 dns.unx.io
+
+# us.kg
+outdoor.us.kg
 
 # usable privacy
 adfree.usableprivacy.net
@@ -585,14 +3180,237 @@ v.recipes
 # vaioswolke.xyz
 dns.vaioswolke.xyz
 
+# valconnect.ru
+dns.valconnect.ru
+
+# varag.es
+dns.arsys.varag.es
+
+# vasi.li
+tor.vasi.li
+
+# velyn.my.id
+dns.velyn.my.id
+
+# venclous.org
+dns.venclous.org
+
+# vendorvista.xyz
+securedns.vendorvista.xyz
+
+# vexnet.ro
+adgx.vexnet.ro
+
+# viet.date
+ad.viet.date
+
+# vilbav.id.lv
+guard-1.vilbav.id.lv
+guard-2.vilbav.id.lv
+
+# vinnyp.xyz
+dns.vinnyp.xyz
+
+# virelonix.com
+dns.virelonix.com
+
+# virttec.net
+alina.virttec.net
+
+# vkname.com
+dns.vkname.com
+
+# vod11.xyz
+dns.vod11.xyz
+
+# von-ah.com
+dns3.von-ah.com
+
+# vorlif.org
+vorlif.org
+
+# vortanix.com
+wag1.vortanix.com
+
+# vozersky.com
+adguard.vozersky.com
+
+# vrtmrz.net
+gw-ex.vrtmrz.net
+
+# vseti.top
+mdns.vseti.top
+
+# vseti.top
+pdns.vseti.top
+
+# vtcuong.site
+vtcuong.site
+
 # w3c tag
 dns.w3ctag.org
+
+# wallura.eu
+adguard.wallura.eu
+
+# walshnet.co.uk
+dns.walshnet.co.uk
 
 # waringer-atg.de
 abel.waringer-atg.de
 
+# warma.me
+dns.warma.me
+
+# warpnine.de
+dns.warpnine.de
+
+# webnmail.de
+doh.webnmail.de
+
+# webpurify.com.br
+webpurify.com.br
+
+# wehao.net
+resov.wehao.net
+
+# wellstsai.com
+dns.wellstsai.com
+
+# wendly.com
+dns.wendly.com
+
+# wenru.xyz
+zhang.wenru.xyz
+
+# wewitro.net
+doh.wewitro.net
+
+# whalebone.io
+doh-rs.whalebone.io
+
+# where.tf
+adguard.where.tf
+
+# whydev.pw
+dns.whydev.pw
+
+# wibenson.cloud
+dns.wibenson.cloud
+
+# wifire.it
+dns1-secure.wifire.it
+
+# wifri.space
+adguard.wifri.space
+
 # wikimedia dns
 wikimedia-dns.org
+
+# wil.cloud
+dns-1.wil.cloud
+dns-2.wil.cloud
+
+# wns.watch
+dns.wns.watch
+dnsbk.wns.watch
+
+# workx.dev adguard
+adguard.workx.dev
+ads.wordlez.com
+
+# workx.dev
+dns.workx.dev
+dns2.workx.dev
+
+# wozcom.ru
+hope.wozcom.ru
+
+# wwb1215.com
+adguard.rn.wwb1215.com
+
+# xaoimoon.fr
+adb-home.xaoimoon.fr
+adb-wan.xaoimoon.fr
+
+# xbcpb668.com
+xbcpb668.com
+
+# xbox-dns.ru
+xbox-dns.ru
+
+# xcom.pro
+doh.xcom.pro
+
+# xfinity.com
+doh.xfinity.com
+doh2.gslb2.xfinity.com
+
+# xhost.tw
+dns.xhost.tw
+
+# xivilay.dev
+dns.xivilay.dev
+
+# xlhome.eu
+dns.xlhome.eu
+
+# xlion.tw
+dns.xlion.tw
+
+# xorlet.ru
+doh.xorlet.ru
+
+# xuispx.xyz
+ag.xuispx.xyz
+
+# xuming.studio
+dns.xuming.studio
+
+# xv.fi
+dns.xv.fi
+
+# xwdmw.xyz
+dns.xwdmw.xyz
+
+# xx3210766.live
+v2.xx3210766.live
+
+# y2f.xyz
+dns.y2f.xyz
+
+# yandex.net
+common.dot.dns.yandex.net
+
+# yandex.net
+family.dot.dns.yandex.net
+
+# yandex.net
+safe.dot.dns.yandex.net
+
+# yazilimatolye.com
+lion.yazilimatolye.com
+
+# yepdns.com
+sg.yepdns.com
+
+# your-dns.run
+your-dns.run
+
+# yovbak.com
+yovbak.com
+
+# ys4.de
+ys4.de
+
+# ytpom.ru
+dns.ytpom.ru
+
+# yu.dev
+dns.yu.dev
+
+# yuki2th.xyz
+adguard.yuki2th.xyz
 
 # yunzheng lab dns unfiltered
 dns.yunzheng.space
@@ -600,5 +3418,56 @@ dns.yunzheng.space
 # yunzheng lab dns
 filter.dns.yunzheng.space
 
+# yurigamma.org
+headsdns.yurigamma.org
+
+# yuvelirtut.website
+yuvelirtut.website
+
+# yuyz.net
+dns.yuyz.net
+
+# yuzia.cc
+dns.yuzia.cc
+
+# yybyy.wiki
+adg.yybyy.wiki
+
+# zarchbox.fr
+dns.zarchbox.fr
+
 # zdn.ro
 zdn.ro
+
+# zemows.industries
+dns.zemows.industries
+
+# zernico.de
+adguard-kartoffel.zernico.de
+
+# zesi.org
+adguard.zesi.org
+
+# zombire.ru
+dns.zombire.ru
+
+# zui.lol
+dns.zui.lol
+
+# zxcvb.pp.ua
+zxcvb.pp.ua
+
+# zyxienn.fun
+dns.zyxienn.fun
+
+# zznet.fun
+ams.core.access.zznet.fun
+hkg.core.access.zznet.fun
+hkg2.edge.access.zznet.fun
+lax.core.access.zznet.fun
+nrt.core.access.zznet.fun
+sin.core.access.zznet.fun
+syd.core.access.zznet.fun
+
+# zzuhacker.cn
+dns.zzuhacker.cn
