@@ -1,10 +1,10 @@
 #
 # Title: Che's DNS over HTTPS Block List
 # Description: The Blocklist to filter DNS over HTTPS domains. Data source for the list is https://github.com/curl/curl/wiki/DNS-over-HTTPS.
-# Version: 2026-12-19
+# Version: 2026-12-26
 # Homepage: https://github.com/krsmanovic/dns-doh-blocklist
 # Raw URL: https://raw.githubusercontent.com/krsmanovic/dns-doh-blocklist/refs/heads/main/doh_blocklist.txt
-# Last modified: 2026-12-19T05:27:57.461460+00Z
+# Last modified: 2026-12-26T06:12:49.136344+00Z
 #
 
 # 00dani.me
@@ -2470,9 +2470,6 @@ dns2.porteii.com
 
 # ppppparas.top
 adguard.ppppparas.top
-
-# practically unhackable
-dns.practicallyunhackable.com
 
 # prajwolbikramadhikari.com.np
 dns.prajwolbikramadhikari.com.np
