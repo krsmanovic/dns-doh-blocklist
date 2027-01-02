@@ -1,10 +1,10 @@
 #
 # Title: Che's DNS over HTTPS Block List
 # Description: The Blocklist to filter DNS over HTTPS domains. Data source for the list is https://github.com/curl/curl/wiki/DNS-over-HTTPS.
-# Version: 2026-12-26
+# Version: 2027-01-02
 # Homepage: https://github.com/krsmanovic/dns-doh-blocklist
 # Raw URL: https://raw.githubusercontent.com/krsmanovic/dns-doh-blocklist/refs/heads/main/doh_blocklist.txt
-# Last modified: 2026-12-26T06:12:49.136344+00Z
+# Last modified: 2027-01-02T06:45:48.551026+00Z
 #
 
 # 00dani.me
@@ -2206,7 +2206,7 @@ doh.nic.lv
 dns.nick-slowinski.de
 
 # nicolas dorriere
-doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr
+dns.nicolas-dorriere.fr
 
 # nieto.app
 dns.nieto.app
@@ -2588,6 +2588,9 @@ adguard.rdekuyper.nl
 
 # rdnls.ru
 1.rdnls.ru
+
+# Reaslity DNS
+dns.reaslity.com
 
 # redhosting.com.ar
 dns.redhosting.com.ar
